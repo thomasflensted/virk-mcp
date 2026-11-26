@@ -145,7 +145,7 @@ export function financialReport(src: Any) {
   return {
     cvr: src?.cvrNummer,
     caseNumber: src?.sagsNummer,
-    publishedAt: src?.offentliggoerelsestidspunkt,
+    publishedAt: src?.offentliggoerelsesTidspunkt,
     type: src?.offentliggoerelsestype,
     period: src?.regnskab?.regnskabsperiode
       ? { start: src.regnskab.regnskabsperiode.startDato, end: src.regnskab.regnskabsperiode.slutDato }

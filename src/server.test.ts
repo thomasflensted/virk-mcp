@@ -142,7 +142,7 @@ describe("cvr-mcp", () => {
   it("list_financial_reports works without credentials", async () => {
     const report = {
       cvrNummer: 12345678,
-      offentliggoerelsestidspunkt: "2026-05-01T10:00:00Z",
+      offentliggoerelsesTidspunkt: "2026-05-01T10:00:00Z",
       regnskab: { regnskabsperiode: { startDato: "2025-01-01", slutDato: "2025-12-31" } },
       dokumenter: [{ dokumentType: "AARSRAPPORT", dokumentMimeType: "application/pdf", dokumentUrl: "http://example/r.pdf" }],
     };

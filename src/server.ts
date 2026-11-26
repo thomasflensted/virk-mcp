@@ -169,7 +169,7 @@ export function createServer(client: CvrClient): McpServer {
       run(async () => {
         const res = await client.search("offentliggoerelser", {
           query: { term: { cvrNummer: Number(cvr) } },
-          sort: [{ offentliggoerelsestidspunkt: { order: "desc" } }],
+          sort: [{ offentliggoerelsesTidspunkt: { order: "desc" } }],
           size: limit,
         });
         return { total: res.total, results: res.hits.map((h) => financialReport(h._source)) };
